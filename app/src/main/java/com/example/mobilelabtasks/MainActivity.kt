@@ -1,4 +1,3 @@
-
 package com.example.mobilelabtasks
 
 import android.os.Bundle
