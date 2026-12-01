@@ -54,4 +54,5 @@ dependencies {
 
     // Fragment support
     implementation("androidx.fragment:fragment-ktx:1.8.9")
+    implementation("androidx.compose.material:material-icons-extended")
 }

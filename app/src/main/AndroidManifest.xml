@@ -5,10 +5,14 @@
         android:allowBackup="true"
         android:label="Connect"
         android:supportsRtl="true"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:theme="@android:style/Theme.Material.Light">
 
         <activity
             android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MenuActivity"
             android:exported="false" />
 
         <activity
